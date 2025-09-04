@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>OutNetworks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bulma CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="../dev/css/styles.css">
+</head>
+<body style="background-image: url('https://source.unsplash.com/1600x900/?landscape'); background-size: cover; height: 100vh;">
+
+  <!-- Navbar personalizado sin Bulma -->
+  <nav class="custom-navbar">
+    <div class="custom-navbar-logo">
+      <a href="#" class="custom-navbar-logo-link">
+        <img src="../public/assets/img/Logo.png" alt="Outnetworks logo" />
+      </a>
+    </div>
+    <button class="custom-navbar-burger" id="customBurger" aria-label="menu" aria-expanded="false" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="custom-navbar-menu" id="customMenu">
+      <a class="custom-navbar-link" href="#">Inicio</a>
+      <a class="custom-navbar-link" href="#">Servicios</a>
+      <a class="custom-navbar-link" href="#">Contacto</a>
+      <button class="custom-navbar-btn">Registrarse</button>
+    </div>
+  </nav>
+  
+<!-- Hero 1 -->
+<div class="hero is-fullheight" style="background: linear-gradient(180deg, #0B0D26 0%, #211937 50%, #32164B 100%);">
+  <div class="hero-bg-flex" style="display: flex; align-items: center; justify-content: center; position: relative;">
+    <!-- Fondo SVG animado de tecnologías de redes computacionales -->
+    <svg width="100%" height="100%" viewBox="0 0 1200 600" style="position:absolute; left:0; top:180px; z-index:0; opacity:0.18;" id="network-bg">
+      <defs>
+        <radialGradient id="nodeGrad" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff" />
+          <stop offset="50%" stop-color="#727274" />
+          <stop offset="100%" stop-color="#0B0D26" />
+        </radialGradient>
+        <linearGradient id="cableGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#fff" />
+          <stop offset="50%" stop-color="#8E44EC" />
+          <stop offset="100%" stop-color="#727274" />
+        </linearGradient>
+        <linearGradient id="serverGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fff700" />
+          <stop offset="50%" stop-color="#fff" />
+          <stop offset="100%" stop-color="#727274" />
+        </linearGradient>
+        <linearGradient id="routerGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#00bfff" />
+          <stop offset="50%" stop-color="#fff" />
+          <stop offset="100%" stop-color="#0B0D26" />
+        </linearGradient>
+      </defs>
+      <!-- Partículas tipo estrellas -->
+      <circle class="svg-particle" cx="100" cy="100" r="2.5" fill="#fff" />
+      <circle class="svg-particle" cx="300" cy="80" r="1.8" fill="#727274" />
+      <circle class="svg-particle" cx="500" cy="200" r="2.2" fill="#fff700" />
+      <circle class="svg-particle" cx="800" cy="120" r="1.5" fill="#0B0D26" />
+      <circle class="svg-particle" cx="1100" cy="90" r="2.8" fill="#fff" />
+      <circle class="svg-particle" cx="950" cy="300" r="2" fill="#727274" />
+      <circle class="svg-particle" cx="400" cy="550" r="2.3" fill="#fff" />
+      <circle class="svg-particle" cx="700" cy="500" r="1.7" fill="#8E44EC" />
+      <circle class="svg-particle" cx="1150" cy="580" r="2.1" fill="#fff700" />
+    </svg>
+    <!-- Contenido principal -->
+    <div class="container" style="position:relative; z-index:1; display: flex; align-items: center; justify-content: center; height: 100%;">
+      <div class="columns is-vcentered is-variable is-8">
+        <div class="column is-6">
+          <h1 class="title is-1 has-text-white">
+            “Desde tu red hasta tu sitio web: todo seguro, todo funcional.”
+          </h1>
+          <p class="subtitle has-text-light mt-4">
+            Soluciones integrales para tus necesidades.<br>
+            Desde tu cableado hasta la pantalla de tus clientes.
+          </p>
+        </div>
+        <div class="column is-6 has-text-centered">
+          <figure class="image is-4by3">
+            <img src="https://source.unsplash.com/600x400/?network,technology" alt="Red computacional">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Hero 2 -->
+<div class="hero is-fullheight colorBackground" style="background: linear-gradient(180deg, #32164B 0%, #211937 50%, #0B0D26 100%);">
+  <div class="hero-bg-flex" style="display: flex; align-items: center; justify-content: center; position: relative;">
+    <!-- Fondo SVG animado de tecnologías de redes computacionales -->
+    <svg width="100%" height="100%" viewBox="0 0 1200 600" style="position:absolute; left:0; top:180px; z-index:0; opacity:0.18;" id="network-bg">
+      <defs>
+        <radialGradient id="nodeGrad" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff" />
+          <stop offset="50%" stop-color="#727274" />
+          <stop offset="100%" stop-color="#32164B" />
+        </radialGradient>
+        <linearGradient id="cableGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#fff" />
+          <stop offset="50%" stop-color="#8E44EC" />
+          <stop offset="100%" stop-color="#727274" />
+        </linearGradient>
+        <linearGradient id="serverGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fff700" />
+          <stop offset="50%" stop-color="#fff" />
+          <stop offset="100%" stop-color="#727274" />
+        </linearGradient>
+        <linearGradient id="routerGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#00bfff" />
+          <stop offset="50%" stop-color="#fff" />
+          <stop offset="100%" stop-color="#32164B" />
+        </linearGradient>
+      </defs>
+      <!-- Partículas tipo estrellas -->
+      <circle class="svg-particle" cx="100" cy="100" r="2.5" fill="#fff" />
+      <circle class="svg-particle" cx="300" cy="80" r="1.8" fill="#727274" />
+      <circle class="svg-particle" cx="500" cy="200" r="2.2" fill="#fff700" />
+      <circle class="svg-particle" cx="800" cy="120" r="1.5" fill="#0B0D26" />
+      <circle class="svg-particle" cx="1100" cy="90" r="2.8" fill="#fff" />
+      <circle class="svg-particle" cx="950" cy="300" r="2" fill="#727274" />
+      <circle class="svg-particle" cx="400" cy="550" r="2.3" fill="#fff" />
+      <circle class="svg-particle" cx="700" cy="500" r="1.7" fill="#8E44EC" />
+      <circle class="svg-particle" cx="1150" cy="580" r="2.1" fill="#fff700" />
+    </svg>
+    <!-- Contenido principal -->
+    <div class="container">
+      <div class="card-container">
+        <!-- Card 1 -->
+        <div class="card">
+          <div class="card-icon">&#127760;</div>
+          <div class="card-title">Instalaciones y Administración de redes informáticas</div>
+          <div class="card-description">Enhance your network performance with cutting-edge solutions.</div>
+          <button class="card-button">Learn More</button>
+        </div>
+        <!-- Card 2 -->
+        <div class="card">
+          <div class="card-icon">&#9729;</div>
+          <div class="card-title">IoT</div>
+          <div class="card-description">Creamos tu casa inteligente de tus sueños.</div>
+          <button class="card-button">Learn More</button>
+        </div>
+        <!-- Card 3 -->
+        <div class="card">
+          <div class="card-icon">&#128274;</div>
+          <div class="card-title">Seguridad y CCTV</div>
+          <div class="card-description">Protección de tu hogar, oficinas o industria por cámaras y sistemas de seguridad.</div>
+          <button class="card-button">Learn More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <footer class="custom-footer">
+    <div class="custom-footer-content">
+      <p>© 2025 Outnetworks. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script para el menú burger en móvil -->
+  <script>
+    const navbar = document.querySelector('.custom-navbar');
+    const hero1 = document.querySelector('.hero.is-fullheight');
+    const hero2 = document.querySelector('.hero.colorBackground');
+
+    function updateNavbarColor() {
+      const hero1Rect = hero1.getBoundingClientRect();
+      const hero2Rect = hero2.getBoundingClientRect();
+      // Si el navbar está sobre hero1
+      if (hero1Rect.top <= 80 && hero1Rect.bottom > 80) {
+        navbar.style.background = '#0B0D26';
+      }
+      // Si el navbar está sobre hero2
+      else if (hero2Rect.top <= 80 && hero2Rect.bottom > 80) {
+        navbar.style.background = '#32164B';
+      }
+      // Si el navbar está fuera de los hero, usar el degradado principal
+      else {
+        navbar.style.background = 'linear-gradient(90deg, #0B0D26 0%, #211937 50%, #32164B 100%)';
+      }
+    }
+    window.addEventListener('scroll', updateNavbarColor);
+    updateNavbarColor();
+  </script>
+
+</body>
+</html>
